@@ -1,13 +1,7 @@
 {
   "target": "https://almanac-carbon-babied.ngrok-free.dev",
-  "updatedAt": "2026-12-30T10:44:32Z",
+  "updatedAt": "2026-12-30T18:05:31Z",
   "checks": [
-    {
-      "at": "2026-11-29T02:23:42Z",
-      "code": 200,
-      "ok": true,
-      "ms": 383
-    },
     {
       "at": "2026-11-29T10:45:06Z",
       "code": 200,
@@ -585,6 +579,13 @@
       "code": 404,
       "error": "HTTP 404",
       "ms": 136
+    },
+    {
+      "at": "2026-12-30T18:05:31Z",
+      "ok": false,
+      "code": 404,
+      "error": "HTTP 404",
+      "ms": 66
     }
   ]
 }
